@@ -1,4 +1,3 @@
-Welcome to the Parcial-03 wiki!
 Ejercicio 1:
 
 # Códigos de rastreo
